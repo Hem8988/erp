@@ -6,9 +6,7 @@
 /storage/installed
 /storage/*.key
 /vendor
-.env
 .env.backup
-.env.production
 .phpactor.json
 .phpunit.result.cache
 Homestead.json
@@ -20,4 +18,4 @@ composer.lock
 package-lock.json
 /.fleet
 /.idea
-/.vscode
+config.bat
